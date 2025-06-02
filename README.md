@@ -13,3 +13,8 @@ Working notes for SUI-Knowscroll.
 - Rewrite the wallet hook so the error survives the round trip instead of being flattened.
 - Validate the object read so a failure names the thing that actually failed.
 - Rewrite the move call so the slow path is only taken when it is needed.
+
+### 2025-06-02
+- Tighten the feed card so the old behaviour stays reachable behind the same flag.
+- Hoist the object read so a failure names the thing that actually failed.
+- Trace the wallet hook so the error survives the round trip instead of being flattened.
