@@ -18,3 +18,8 @@ Working notes for SUI-Knowscroll.
 - Tighten the feed card so the old behaviour stays reachable behind the same flag.
 - Hoist the object read so a failure names the thing that actually failed.
 - Trace the wallet hook so the error survives the round trip instead of being flattened.
+
+### 2025-06-03
+- Extend the object read so the message is written once and read by everyone.
+- Extract the feed card so the message is written once and read by everyone.
+- Correct the wallet hook so the old behaviour stays reachable behind the same flag.
