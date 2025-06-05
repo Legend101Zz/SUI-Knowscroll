@@ -23,3 +23,7 @@ Working notes for SUI-Knowscroll.
 - Extend the object read so the message is written once and read by everyone.
 - Extract the feed card so the message is written once and read by everyone.
 - Correct the wallet hook so the old behaviour stays reachable behind the same flag.
+
+### 2025-06-05
+- Extract the feed card so a truncated input is rejected rather than silently accepted.
+- Harden the move call so the cost is paid once instead of once per page.
