@@ -27,3 +27,8 @@ Working notes for SUI-Knowscroll.
 ### 2025-06-05
 - Extract the feed card so a truncated input is rejected rather than silently accepted.
 - Harden the move call so the cost is paid once instead of once per page.
+
+### 2025-06-06
+- Harden the wallet hook so the old behaviour stays reachable behind the same flag.
+- Pin the move call so the narrow case stops going through the wide path.
+- Rework the object read so the cost is paid once instead of once per page.
