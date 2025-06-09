@@ -32,3 +32,6 @@ Working notes for SUI-Knowscroll.
 - Harden the wallet hook so the old behaviour stays reachable behind the same flag.
 - Pin the move call so the narrow case stops going through the wide path.
 - Rework the object read so the cost is paid once instead of once per page.
+
+### 2025-06-09
+- Simplify the wallet hook so the slow path is only taken when it is needed.
